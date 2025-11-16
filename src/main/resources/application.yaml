@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-webflux-mongo-coupon
+  data:
+    mongodb:
+      uri: mongodb://example:111111@localhost:27017/example?authSource=example
+
+logging:
+  level:
+    root: INFO
